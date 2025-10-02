@@ -7,15 +7,24 @@ class Program
         Console.Write("Введите номер билета: ");
         int ticket = int.Parse(Console.ReadLine());
         
-        int digit1 = ticket / 100000;
-        int digit2 = (ticket / 10000) % 10;
-        int digit3 = (ticket / 1000) % 10;
-        int digit4 = (ticket / 100) % 10;
-        int digit5 = (ticket / 10) % 10;
-        int digit6 = ticket % 10;
+        int sumFirstHalf = 0;
+        int sumSecondHalf = 0;
         
-        bool isLucky = (digit1 + digit2 + digit3) == (digit4 + digit5 + digit6);
+        // Сумма первых трех цифр
+        for (int i = 5; i >= 3; i--)
+        {
+            int digit = (ticket / (int)Math.Pow(10, i)) % 10;
+            sumFirstHalf += digit;
+        }
         
+        // Сумма последних трех цифр
+        for (int i = 2; i >= 0; i--)
+        {
+            int digit = (ticket / (int)Math.Pow(10, i)) % 10;
+            sumSecondHalf += digit;
+        }
+        
+        bool isLucky = sumFirstHalf == sumSecondHalf;
         Console.WriteLine(isLucky);
     }
 }

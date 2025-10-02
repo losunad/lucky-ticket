@@ -12,3 +12,4 @@ C:\Users\losunad\.vscode\Lucky ticket\Lucky ticket\obj\Debug\net9.0\refint\Lucky
 C:\Users\losunad\.vscode\Lucky ticket\Lucky ticket\obj\Debug\net9.0\Lucky ticket.pdb
 C:\Users\losunad\.vscode\Lucky ticket\Lucky ticket\obj\Debug\net9.0\Lucky ticket.genruntimeconfig.cache
 C:\Users\losunad\.vscode\Lucky ticket\Lucky ticket\obj\Debug\net9.0\ref\Lucky ticket.dll
+C:\Users\losunad\.vscode\Lucky ticket\Lucky ticket\obj\Debug\net9.0\Lucky ticket.sourcelink.json
